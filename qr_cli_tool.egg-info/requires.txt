@@ -1,0 +1,6 @@
+click>=8.0
+qrcode>=7.0
+pillow>=9.0
+
+[read]
+pyzbar>=0.1.9

@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+qr_cli_tool.egg-info/PKG-INFO
+qr_cli_tool.egg-info/SOURCES.txt
+qr_cli_tool.egg-info/dependency_links.txt
+qr_cli_tool.egg-info/entry_points.txt
+qr_cli_tool.egg-info/requires.txt
+qr_cli_tool.egg-info/top_level.txt
+qrcli/__init__.py
+qrcli/cli.py
